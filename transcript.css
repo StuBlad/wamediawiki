@@ -1,0 +1,227 @@
+p {
+    margin: 8px;
+}
+
+span {
+    padding: 2px;
+}
+
+.waenteringlocale {
+    background: white;
+    color: black;
+    border-radius: 5px;
+    padding: 3px
+}
+
+.esp {
+    background: white;
+    color: black;
+    border-radius: 5px;
+    padding: 3px
+}
+
+.spoken {
+    border-radius: 5px;
+    padding: 3px
+}
+
+.wabackground {
+	background: #333;
+	padding: 3px;
+	max-width: 695px;
+	margin: auto;
+}
+
+.wasystemballoon {
+	color: #fbffff;
+	background: #ff0000;
+    border-radius: 5px;
+    padding: 3px
+}
+
+.wainfoballoon {
+	color: #fbffff;
+	background: #009f00;
+    border-radius: 5px;
+    padding: 3px
+}
+
+.wabannercolor {
+	color: #330000;
+	background: #f3dfcb;
+}
+
+.wacolorpairavatarself {
+	color: #dbffff;
+	background: #272fdb;
+}
+
+.wacolorpair1 {
+	color: #c3ef4b;
+	background: #076b00;
+}
+
+.wacolorpair2 {
+	color: #f3d3fb;
+	background: #7f4f97;
+}
+
+.wacolorpair3 {
+	color: #ffc7c7;
+	background: #b70000;
+}
+
+.wacolorpair4 {
+	color: #ebebeb;
+	background: #3f3f3f;
+}
+
+.wacolorpair5 {
+	color: #ebe79f;
+	background: #ab7b43;
+}
+
+.wacolorpair6 {
+	color: #fbefe3;
+	background: #8f4313;
+}
+
+.wacolorpair7 {
+	color: #f7f397;
+	background: #836f23;
+}
+
+.wacolorpair8 {
+	color: #ffbf27;
+	background: #4b0000;
+}
+
+.wacolorpair9 {
+	color: #cfbbbf;
+	background: #636b87;
+}
+
+.wacolorpair10 {
+	color: #c3d7ab;
+	background: #63270f;
+}
+
+.wacolorpair11 {
+	color: #dfebff;
+	background: #070787;
+}
+
+.wacolorpair12 {
+	color: #fbdfcb;
+	background: #83330b;
+}
+
+.wacolorpair13 {
+	color: #fffbaf;
+	background: #b3671b;
+}
+
+.wacolorpair14 {
+	color: #f3dfcb;
+	background: #330000;
+}
+
+.wacolorpair15 {
+	color: #9fc373;
+	background: #173347;
+}
+
+.wacolorpair16 {
+	color: #afafaf;
+	background: #131313;
+}
+
+.wacolorpair17 {
+	color: #e38f8b;
+	background: #ffdbdb;
+}
+
+.wacolorpair18 {
+	color: #cfabd7;
+	background: #7f4f97;
+}
+
+.wacolorpair19 {
+	color: #00b7b7;
+	background: #2b573f;
+}
+
+.wacolorpair20 {
+	color: #cf9f9f;
+	background: #83532f;
+}
+
+.wacolorpair21 {
+	color: #ab7b43;
+	background: #ebd373;
+}
+
+.wacolorpair22 {
+	color: #9f9f63;
+	background: #f7f397;
+}
+
+.wacolorpair23 {
+	color: #636b87;
+	background: #dfebff;
+}
+
+.wacolorpair24 {
+	color: #6f6f6f;
+	background: #dfdfdf;
+}
+
+.wacolorpair25 {
+	color: #973f3f;
+	background: #ffc7c7;
+}
+
+.wacolorpair26 {
+	color: #dbb38f;
+	background: #774b4b;
+}
+
+.wacolorpair27 {
+	color: #eba377;
+	background: #83532f;
+}
+
+.wacolorpair28 {
+	color: #2f674b;
+	background: #9fc373;
+}
+
+.wacolorpair29 {
+	color: #8f5f5f;
+	background: #cfbbbf;
+}
+
+.wacolorpair30 {
+	color: #cb7373;
+	background: #fbd3b3;
+}
+
+.wacolorpair31 {
+	color: #9b139b;
+	background: #eba7eb;
+}
+
+.wacolorpair32 {
+	color: #0b0b6b;
+	background: #bbcbf7;
+}
+
+.wacolorpair33 {
+	color: #330000;
+	background: #f3dfcb;
+}
+
+.wacolorpair34{
+	color: #0b0baf;
+	background: #dfebff;
+}
